@@ -2,6 +2,13 @@
 
 Toate schimbările importante ale aplicației, cele mai noi primele.
 
+## [9.4] — 8 decembrie 2026
+
+### Adăugat
+- Bifa **„Fără disc: deschide Disc propriu”** din bara de sus. Când e bifată, la o poză fără disc aplicația trece singură pe doar copertă, spune asta și deschide fereastra **💿 Disc propriu**. Nebifată, pune întrebarea de până acum. Alegerea se păstrează și după repornire.
+- **🎚 Poziție**: săgeți ▲ ▼ ◀ ▶ la capetele glisoarelor, care mută cu 0.5; ținute apăsat, se repetă. Merg și săgețile de pe tastatură, după un clic pe preview.
+- **✏️ Text**: butoane − / + lângă fiecare câmp, ca fiecare rând să poată fi mărit sau micșorat separat, între 50% și 200%. Un clic pe procent îl readuce la 100%. La 100%, textul arată exact ca până acum.
+
 ## [9.3] — 13 noiembrie 2026
 
 ### Adăugat
